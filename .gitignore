@@ -1,0 +1,44 @@
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editors ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Office / WPS temp & lock files ----
+~$*
+*.tmp
+*.bak
+.wps-lock
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+
+# ---- Build & output ----
+output/
+out/
+*.log
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example

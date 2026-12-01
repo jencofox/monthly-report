@@ -38,6 +38,9 @@ output/
 out/
 *.log
 
+# ---- WorkBuddy project data ----
+.workbuddy/
+
 # ---- Secrets ----
 .env
 .env.*
